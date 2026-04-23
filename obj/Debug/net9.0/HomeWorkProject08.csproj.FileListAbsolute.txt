@@ -1,0 +1,14 @@
+C:\Users\nguye\RiderProjects\HomeWorkProject08\HomeWorkProject08\bin\Debug\net9.0\HomeWorkProject08.exe
+C:\Users\nguye\RiderProjects\HomeWorkProject08\HomeWorkProject08\bin\Debug\net9.0\HomeWorkProject08.deps.json
+C:\Users\nguye\RiderProjects\HomeWorkProject08\HomeWorkProject08\bin\Debug\net9.0\HomeWorkProject08.runtimeconfig.json
+C:\Users\nguye\RiderProjects\HomeWorkProject08\HomeWorkProject08\bin\Debug\net9.0\HomeWorkProject08.dll
+C:\Users\nguye\RiderProjects\HomeWorkProject08\HomeWorkProject08\bin\Debug\net9.0\HomeWorkProject08.pdb
+C:\Users\nguye\RiderProjects\HomeWorkProject08\HomeWorkProject08\obj\Debug\net9.0\HomeWorkProject08.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nguye\RiderProjects\HomeWorkProject08\HomeWorkProject08\obj\Debug\net9.0\HomeWorkProject08.AssemblyInfoInputs.cache
+C:\Users\nguye\RiderProjects\HomeWorkProject08\HomeWorkProject08\obj\Debug\net9.0\HomeWorkProject08.AssemblyInfo.cs
+C:\Users\nguye\RiderProjects\HomeWorkProject08\HomeWorkProject08\obj\Debug\net9.0\HomeWorkProject08.csproj.CoreCompileInputs.cache
+C:\Users\nguye\RiderProjects\HomeWorkProject08\HomeWorkProject08\obj\Debug\net9.0\HomeWorkProject08.dll
+C:\Users\nguye\RiderProjects\HomeWorkProject08\HomeWorkProject08\obj\Debug\net9.0\refint\HomeWorkProject08.dll
+C:\Users\nguye\RiderProjects\HomeWorkProject08\HomeWorkProject08\obj\Debug\net9.0\HomeWorkProject08.pdb
+C:\Users\nguye\RiderProjects\HomeWorkProject08\HomeWorkProject08\obj\Debug\net9.0\HomeWorkProject08.genruntimeconfig.cache
+C:\Users\nguye\RiderProjects\HomeWorkProject08\HomeWorkProject08\obj\Debug\net9.0\ref\HomeWorkProject08.dll
